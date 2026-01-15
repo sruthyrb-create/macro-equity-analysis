@@ -46,32 +46,5 @@ Forecast Performance (Test Set):
 - SARIMAX RMSE: 4.882%
 
 ═══════════════════════════════════════════════════════════════════════════
-
-RESUME-READY DESCRIPTION:
-
-"Conducted a regime-based macroeconomic analysis examining the impact of monetary 
-policy, inflation, and labor market dynamics on U.S. equity markets using time-
-series modeling; framed findings in market and policy implications aligned with 
-sell-side research practices."
-
+PROJECT COMPLETE
 ═══════════════════════════════════════════════════════════════════════════
-
-NEXT STEPS FOR ENHANCEMENT:
-
-1. Extend analysis to international markets (DM/EM comparison)
-2. Incorporate credit spread dynamics (IG/HY)
-3. Add earnings and valuation metrics (P/E, ERP)
-4. Implement more sophisticated regime-switching models (Markov)
-5. Analyze intra-regime transitions (early vs late cycle)
-
-═══════════════════════════════════════════════════════════════════════════
-
-This project is ready for:
-• Portfolio presentation
-• Resume inclusion
-• Technical interviews (can defend methodology and assumptions)
-• Further academic or professional development
-
-Completion Time: Executable in ≤14 days
-Complexity Level: Intermediate (Research Analyst)
-Interview Readiness: High
